@@ -3,7 +3,7 @@ import Image from "next/image";
 
 const Header = () => {
     return(
-         <header className="m-4">
+         <header className="m-4 sticky top-4 shadow-md">
           <nav className=" bg-bg h-24 px-4  flex justify-between">
             <Link href="/" >
               <div className=" h-full flex flex-row items-center gap-4">

@@ -1,8 +1,6 @@
 @import "tailwindcss";
 
-* {
-  box-sizing: border-box;
-}
+
 
 :root {
   --background: #ffffff;
@@ -40,6 +38,11 @@
     }
 }
 
+* {
+  box-sizing: border-box;
+  color: var(--primary);
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
@@ -50,6 +53,8 @@ nav {
   font-size: var(--nav-text);
   color: var(--primary);
 }
+
+
 
 .has-dropdown {
   position: relative;
@@ -91,12 +96,18 @@ nav {
   padding: 30px;
 }
 
+.header-hero {
+  font-size: var(--hero-text);
+  font-weight: bold;
+}
+
 .header-one {
   font-size: var(--h1-text);
 }
 
 .header-two {
   font-size: var(--h2-text);
+  font-style: italic;
 }
 
 .header-three {
@@ -113,7 +124,7 @@ nav {
   background-color: var(--bg);
   border: 0.25rem solid var(--primary);
   border-radius: 0.25rem;
-  padding: 1rem;
+  padding: 0.75rem;
 
 }
 
@@ -131,7 +142,7 @@ nav {
   background-color: var(--primary);
   border: 0.25rem solid var(--primary);
   border-radius: 0.25rem;
-  padding: 1rem;
+  padding: 0.75rem;
 
 }
 
@@ -159,4 +170,19 @@ nav {
 .scrollable div {
   scroll-snap-align: start;
 
+}
+
+.support-us {
+  padding: 0;
+}
+
+.foreningen {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+
+.footer-content {
+  padding-left: 0;
+  padding-right: 0;
 }
