@@ -40,7 +40,11 @@
 
 * {
   box-sizing: border-box;
+}
+
+p {
   color: var(--primary);
+  font-size: 16px;
 }
 
 body {
@@ -125,6 +129,7 @@ nav {
   border: 0.25rem solid var(--primary);
   border-radius: 0.25rem;
   padding: 0.75rem;
+  margin-top: 0.75rem;
 
 }
 
@@ -134,6 +139,7 @@ nav {
   background-color: var(--bg);
   border: 0.25rem solid var(--secondary);
   border-radius: 0.25rem;
+
 }
 
 .button-two {
@@ -143,6 +149,7 @@ nav {
   border: 0.25rem solid var(--primary);
   border-radius: 0.25rem;
   padding: 0.75rem;
+  margin-top: 0.75rem;
 
 }
 
@@ -155,11 +162,9 @@ nav {
 }
 
 
-.events-card {
-  min-width: 490px;
-  height: 460px;
-  background-color: var(--secondary);
-  margin-right: 20px
+
+.event-card {
+  color: white;
 }
 
 .scrollable {

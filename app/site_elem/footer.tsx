@@ -4,8 +4,8 @@ import Link from "next/link";
 const Footer = () => {
     return (
         <footer className="w-full bg-bg mt-40 flex flex-col items-center ">
-            <div className="content-container flex flex-row justify-between gap-4 footer-content">
-                <div className="w-1/3 border-2 border-black flex flex-col gap-4 ">
+            <div className="content-container flex flex-row justify-between gap-16 footer-content">
+                <div className="w-1/4 flex flex-col gap-4 ">
                     <div className=" flex flex-row items-center gap-4">
                         <Image 
                         width={80}
@@ -55,7 +55,7 @@ const Footer = () => {
                     </div>
                 </div>
 
-                <div className="w-1/3 flex flex-col gap-8 border-2 border-black">
+                <div className="w-1/5 flex flex-col gap-8">
                     <p>
                         I Ordblindeforeningens Vejledningscenter står vi klar til at hjælpe både privatpersoner, fagfolk, skoler og virksomheder. Vores professionelle vejledning er gratis for alle!
                     </p>
@@ -74,8 +74,7 @@ const Footer = () => {
                     </div>
                 </div>
                 
-
-                <div className="w-1/3  border-2 border-black flex flex-col gap-8">
+                <div className="w-1/4 flex flex-col gap-8">
                     <div>
                         <p>Information til de frivillige</p>
                         <ul className="flex flex-col">

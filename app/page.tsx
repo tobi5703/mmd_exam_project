@@ -1,4 +1,5 @@
 import Link from "next/link";
+import EventCard from "./components/event_card";
 
 const Home = () => {
 
@@ -11,23 +12,15 @@ const Home = () => {
                     <h2 className="header-one">Events og arrangementer</h2>
                     <div className="w-20 h-20 bg-secondary"></div>
                 </div>
-
-                <div className="flex flex-row overflow-auto scrollable">
-                    <div className="events-card">
-
-                    </div>
-
-                     <div className="events-card">
-
-                    </div>
-
-                     <div className="events-card">
-
-                    </div>
-
-                    <div className="events-card">
-
-                    </div>
+ 
+                <div className="flex flex-row overflow-auto scrollable gap-5">
+                    <EventCard />
+                    <EventCard />
+                    <EventCard />
+                    <EventCard />
+                    <EventCard />
+                    <EventCard />
+                    <EventCard />
                 </div>
                 <div>
                     <Link href="/" className="button-one">Se alle events</Link>
@@ -61,7 +54,7 @@ const Home = () => {
             </section>
 
             <section className="protektor content-container flex flex-col gap-4 bg-bg items-center">
-                <h2 className="header-hero">H.K.H Dronning Marie</h2>
+                <h2 className="header-hero">H.K.H Princesse Marie</h2>
                 <div className="flex flex-row justify-between gap-4 ">
                     <div className="bg-black w-70 h-140">
 
