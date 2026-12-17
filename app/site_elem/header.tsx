@@ -13,7 +13,7 @@ const Header = () => {
                   src="/Logo.png" 
                   alt="logo for Ordblindeforeningen Danmark"
                   />
-                  <div className="flex flex-col">
+                  <div className="flex flex-col logo-size">
                     <h1><span style={{fontWeight: "bold"}}>Ordblinde</span>foreningen</h1>
                     <h1>Danmark</h1>
                     

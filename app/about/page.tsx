@@ -1,19 +1,20 @@
 import React from "react";
+import EmployeeCard from "../components/employee_card";
 
 const About = () => {
     return (
         <div className="flex flex-col items-center gap-8">
             <div className="content-container flex flex-col bg-bg">
                 <h1 className="header-one">Om foreningen</h1>
-                <div className="flex flex-row items-center gap-2 justify-between">
+                <div className="flex lg:flex-row items-center gap-2 lg:justify-between flex-col">
                     <div className="w-27/45 bg-primary h-110">
 
                     </div>
-                    <div className="w-16/45 flex flex-col gap-4">
-                        <p>
+                    <div className="w-16/45 lg:w-115 flex flex-col gap-4">
+                        <p className="w-full">
                             Ordblindeforeningen er en medlemsforening, som arbejder aktivt for at hjælpe de næsten 500.000 ordblinde og deres pårørende.
                         </p>
-                        <p>
+                        <p className="w-full">
                             Foreningen skal arbejde for en generel anerkendelse af ordblindhed og udbrede kendskabet til vilkår og muligheder for mennesker med ordblindhed.
                         </p>
                     </div>
@@ -22,7 +23,7 @@ const About = () => {
 
             <div className="content-container flex flex-col bg-bg">
                 <h2 className="header-two">Foreningens formål og historie</h2>
-                <div className="flex flex-row items-center justify-between">
+                <div className="flex lg:flex-row items-center lg:justify-between flex-col gap-4">
                     <div className="flex flex-col w-115 gap-4" >
                         <ul>
                             <li>Vi Varetage interesser for mennesker med ordblindhed over for myndigheder og offentligheden.</li>
@@ -44,7 +45,7 @@ const About = () => {
 
             <div className="content-container flex flex-col bg-bg gap-4">
                 <h2 className="header-two">Bestyrelsen</h2>
-                <div className="flex flex-row justify-between items-center"> 
+                <div className="flex lg:flex-row flex-col lg:justify-between items-center"> 
                     <div className="w-115 gap-4 flex flex-col">
                         <p>Formandskabet består af: Anna Marie Knudsen, Morten Kornerup Frederiksen og Gitte Nielsen .</p>
                         <p>
@@ -55,90 +56,20 @@ const About = () => {
                         Har du brug for at komme i kontakt med foreningens forperson eller formandskab, er du meget velkommen til at skrive til formandskab@ordblind.org. De vil vende tilbage til dig så hurtigt som muligt. Hvis din henvendelse haster, kan du skrive til kontor@ordblind.org , så hjælper vi dig videre med det samme.
                     </p>
                 </div>
-                <div className="grid grid-cols-3 gap-8">
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
+                <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+                    <EmployeeCard />
+                    <EmployeeCard />
+                    <EmployeeCard />
+                    <EmployeeCard />
+                    <EmployeeCard />
+                    <EmployeeCard />
                     
                 </div>
             </div>
 
             <div className="content-container flex flex-col bg-bg gap-4">
                 <h2 className="header-two">Sekretariatet</h2>
-                <div className="flex flex-row justify-between items-center"> 
+                <div className="flex lg:flex-row flex-col lg:justify-between items-center"> 
                      <p className="w-115">
                     Sekretariatet varetager den daglige drift af foreningen. Desuden står sekretariatet for den politiske dialog, projekter, rådgivning, koordinering af aktiviteter, kommunikation, dialog med samarbejdspartnere, kredsservice, Ordblindemagasinet, regnskab med mere.    
                     </p>
@@ -150,90 +81,24 @@ const About = () => {
                     </div>
                    
                 </div>
-                <div className="grid grid-cols-3 gap-8">
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
+                <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+                    <EmployeeCard telefon="87654321"/>
+                    <EmployeeCard />
+                    <EmployeeCard />
+                    <EmployeeCard />
+                    <EmployeeCard />
+                    <EmployeeCard />
+                    <EmployeeCard />
+                    <EmployeeCard />
+                    <EmployeeCard />
                     
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
-                    
-                    <div className="w-full flex flex-col items-center gap-2">
-                        <h3 className="header-three">
-                            Titel
-                        </h3>
-                        <div className="w-full bg-primary h-60"></div>
-                        <p>Periode</p>
-                        <p>TLF</p>
-                        <p>Email 1</p>
-                        <p>Email 2</p>
-                    </div>
                     
                 </div>
             </div>
 
             <div className="content-container bg-bg flex flex-col gap-8">
                 <h2 className="header-two">Ordblindeforeningens medlemskaber i andre organisationer</h2>
-                <div className="flex flex-row justify-between items-center">
+                <div className="flex lg:flex-row flex-col lg:justify-between items-center">
                     <div className="flex flex-col w-115 gap-4" >
                         <h3 className="header-three">Europian Dyslexic Association</h3>
                         <p>
@@ -243,13 +108,13 @@ const About = () => {
                             Du kan læse mere om EDA på deres engelske hjemmeside her.
                         </p>
                     </div>
-                    <div className="w-100 h-40 bg-primary">
+                    <div className="xl:block hidden w-100 h-40 bg-primary">
 
                     </div>
                 </div>
 
-                <div className="flex flex-row justify-between items-center ">
-                     <div className="w-100 h-40 bg-primary">
+                <div className="flex lg:flex-row flex-col lg:justify-between items-center ">
+                     <div className="xl:block hidden w-100 h-40 bg-primary">
 
                     </div>
                     <div className="flex flex-col w-115 gap-4" >

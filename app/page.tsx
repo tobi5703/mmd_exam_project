@@ -27,19 +27,19 @@ const Home = () => {
                 </div>
             </section>
 
-            <section className="support-us content-container flex flex-row justify-between gap-4" >
-                <div className="w-56/100  bg-black">
+            <section className="support-us content-container flex flex-col lg:flex-row justify-between gap-4" >
+                <div className="lg:w-56/100 w-full hidden lg:block   bg-black">
 
                 </div>
                 
-                <div className="w-42/100 bg-bg p-5 flex flex-col gap-4">  
+                <div className="lg:w-42/100 w-full bg-bg p-5 flex flex-col gap-4">  
                     <h2 className="header-two">
                         Støt os
                     </h2>
-                    <p className="w-95">
+                    <p className="xl:w-95 w-full">
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc sed consectetur metus. Aliquam commodo mi ut arcu hendrerit finibus. Ut non quam risus. Aliquam ut magna egestas, egestas justo et, congue nisl.
                     </p>
-                    <p className="w-95">
+                    <p className="xl:w-95 w-full">
                         Proin leo tellus, consectetur sit amet lorem eu, tristique vehicula arcu. Fusce at nulla eros. Sed non lacus urna. Ut lobortis hendrerit ligula, nec scelerisque justo porta auctor. Etiam sit amet lacinia urna. Quisque sagittis sapien sit amet tempor vehicula. Nulla eget nisl molestie, porttitor eros id, dictum velit. 
                     </p>
                     <div className="flex flex-row mt-4 gap-4">
@@ -55,8 +55,8 @@ const Home = () => {
 
             <section className="protektor content-container flex flex-col gap-4 bg-bg items-center">
                 <h2 className="header-hero">H.K.H Princesse Marie</h2>
-                <div className="flex flex-row justify-between gap-4 ">
-                    <div className="bg-black w-70 h-140">
+                <div className="flex flex-col xl:flex-row lg:justify-between gap-4 w-8/10 items-center">
+                    <div className="bg-black w-90 h-140">
 
                     </div>
 
