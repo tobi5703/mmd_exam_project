@@ -169,7 +169,23 @@ nav {
   border-radius: 0.25rem;
 }
 
+.button-card {
+  color: var(--secondaryDark);
+  font-size: var(--h3-text);
+  background-color: var(--bg);
+  border: 0.25rem solid var(--secondaryDark);
+  border-radius: 0.25rem;
+  padding: 0.75rem;
+  margin-top: 0.75rem;
+}
 
+.button-card:hover {
+  color: var(--bg);
+  font-size: var(--h3-text);
+  background-color: var(--secondaryDark);
+  border: 0.25rem solid var(--bg);
+  border-radius: 0.25rem;
+}
 
 .event-card {
   color: white;
@@ -180,7 +196,7 @@ nav {
   flex: none
 }
 
-.scrollable div {
+.scrollable-stop {
   scroll-snap-align: start;
 
 }

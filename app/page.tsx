@@ -82,7 +82,7 @@ const Home = () => {
 
             <div className="w-full bg-bg flex flex-col items-center">
                 <section className="foreningen content-container flex flex-col gap-12 items-center border-primary">
-                    <div className="flex flex-row gap-12">
+                    <div className="flex lg:flex-row items-center flex-col gap-12">
                         <div className="w-56/100 h-40 bg-black">
 
                         </div>
@@ -99,7 +99,7 @@ const Home = () => {
                         </div>
                     </div>
 
-                    <div className="flex flex-row gap-12">
+                    <div className="flex lg:flex-row flex-col-reverse items-center gap-12">
                         <div className="flex flex-col gap-4 w-42/100">
                             <h2 className="header-one">Ordblindeforeningen</h2>
                             <h3 className="header-two">Mission statement</h3>
@@ -128,22 +128,11 @@ const Home = () => {
                     <div className="w-20 h-20 bg-secondary"></div>
                 </div>
 
-                <div className="flex flex-row overflow-auto scrollable">
-                    <div className="events-card">
-
-                    </div>
-
-                     <div className="events-card">
-
-                    </div>
-
-                     <div className="events-card">
-
-                    </div>
-
-                    <div className="events-card">
-
-                    </div>
+                <div className="flex flex-row overflow-auto scrollable gap-5">
+                    <EventCard />
+                    <EventCard />
+                    <EventCard />
+                    <EventCard />
                 </div>
                 <div>
                     <Link href="/" className="button-one">Se alle events</Link>

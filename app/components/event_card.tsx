@@ -3,7 +3,7 @@ import Image from "next/image";
 
 const EventCard = () => {
     return(
-        <div className="event-card h-115 min-w-123 max-w-123 bg-secondary mb-2 flex flex-col p-4">
+        <div className="event-card scrollable-stop h-115 min-w-123 max-w-123 bg-secondary mb-2 flex flex-col p-4">
             <div className="w-full h-62 border-2 border-black">
             </div>
             <h3 className="header-three text-zinc-50">
@@ -14,7 +14,7 @@ const EventCard = () => {
                 <p className="event-card">16:30 - 17:30</p>
             </div>
             <div className="mt-5 flex flex-row gap-4 items-center">
-                <Link href="/" className="button-one" >
+                <Link href="/" className="button-card" >
                 Hent Billet
                 </Link>
                 <p className="event-card">Gratis Event</p>

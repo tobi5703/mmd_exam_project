@@ -7,7 +7,8 @@ const Events = () => {
             <h1 className="header-one">
                 Events
             </h1>
-            <div className="w-full flex flex-row justify-between">
+            <div className="w-full grid xl:grid-cols-2 grid-cols-1 justify-between justify-items-center">
+                <EventCard />
                 <EventCard />
                 <EventCard />
             </div>
