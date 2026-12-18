@@ -31,7 +31,7 @@
   --color-tertiary: var(--tertiary);
   --color-bg: var(--bg);
   --color-bgDark: var(--bgDark);
-  --breakpoint-xl: 73rem; 
+  --breakpoint-xl: 78rem; 
 }
 
 @media (prefers-color-scheme: dark) {
@@ -102,6 +102,24 @@ nav {
   border-bottom: 0.5rem solid var(--primary) ;
 }
 
+.nav-bar-arrow-down {
+   height:0px;
+    width:0px;
+    border:none;
+    border-top:7px solid var(--primary);
+    border-left:7px solid rgba(0,0,0,0);
+    border-right:7px solid rgba(0,0,0,0);
+}
+
+.small-header-icon {
+  background-color: var(--bg);
+
+}
+
+.small-header-icon:hover {
+  background-color: var(--bgDark);
+}
+
 
 .content-container {
   width: 1170px;
@@ -111,19 +129,30 @@ nav {
 .header-hero {
   font-size: var(--hero-text);
   font-weight: bold;
+  color: var(--tertiary)
 }
 
 .header-one {
   font-size: var(--h1-text);
+  color: var(--tertiary)
+
 }
 
 .header-two {
   font-size: var(--h2-text);
   font-style: italic;
+  color: var(--tertiary)
+
 }
 
 .header-three {
   font-size: var(--h3-text);
+  color: var(--tertiary)
+
+}
+
+ul {
+  color: var(--primary);
 }
 
 .nav-text {
@@ -191,6 +220,10 @@ nav {
   color: white;
 }
 
+.event-card h3 {
+  color: white;
+}
+
 .scrollable {
   scroll-snap-type: x mandatory;
   flex: none
@@ -218,14 +251,94 @@ nav {
 
 @media (max-width: 73rem) {
   .content-container {
-    width: 890px;
+    width: 830px;
     padding: 30px;
   }
 }
 
-@media (max-width: 56rem) {
+@media (max-width: 62rem) {
   .content-container {
-    width: 550px;
+    width: 630px;
     padding: 20px;
   }
+  
+}
+
+@media (max-width: 56rem) {
+  .content-container {
+    width: 430px;
+    padding: 20px;
+  }
+  
+  .header-hero {
+    font-size: 52px;
+  }
+
+  .header-one {
+    font-size: 40px;
+  }
+
+  .header-two {
+    font-size: 28px;
+  }
+
+  .header-three {
+    font-size: 20px;
+  }
+}
+
+
+@media (max-width: 27rem) {
+  .content-container {
+    width: 360px;
+    padding: 20px;
+  }
+
+  .header-hero {
+    font-size: 48px;
+  }
+
+  .header-one {
+    font-size: 36px;
+  }
+
+  .header-two {
+    font-size: 24px;
+  }
+
+  .header-three {
+    font-size: 20px;
+  }
+
+  .button-one {
+  font-size: 20px;
+
+
+}
+
+.button-one:hover {
+  font-size: 20px;
+
+
+}
+
+.button-two {
+  font-size: 20px;
+
+
+}
+
+.button-two:hover {
+  font-size: 20px;
+
+}
+
+.button-card {
+  font-size: 20px;
+
+}
+
+.button-card:hover {
+  font-size: 20px;
+}
 }
