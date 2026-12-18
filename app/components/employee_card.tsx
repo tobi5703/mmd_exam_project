@@ -1,5 +1,5 @@
 const EmployeeCard = ({titel = "Title" , img, periode = "Periode", telefon = "12345678", email_en = "email@email.email", email_to = ""}: 
-    {titel:string, img:any, periode:string, telefon:string, email_en:string, email_to:string}) => {
+    {titel?:string, img?:any, periode?:string, telefon?:string, email_en?:string, email_to?:string}) => {
     return(
         <div className="w-full flex flex-col items-center gap-2">
             <h3 className="header-three">
