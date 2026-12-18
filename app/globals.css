@@ -19,7 +19,7 @@
   --nav-text: 16px;
 }
 
-@theme inline {
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
@@ -34,10 +34,7 @@
   --breakpoint-xl: 78rem; 
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    }
-}
+
 
 
 
@@ -85,9 +82,6 @@ nav {
 .has-dropdown:hover .dropdown,
 .has-dropdown:focus-within .dropdown {
   display: block;
-}
-
-.nav-bar-ul {
 }
 
 .nav-bar-li {
