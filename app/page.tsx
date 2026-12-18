@@ -1,5 +1,6 @@
 import Link from "next/link";
 import EventCard from "./components/event_card";
+import Foldout from "./components/foldout";
 
 const Home = () => {
 
@@ -61,7 +62,7 @@ const Home = () => {
                     </div>
 
 
-                    <div className=" flex flex-col gap-4 w-100 p-4">
+                    <div className=" flex flex-col gap-4 w-full md:w-100 p-4">
                         <h3 className="header-two">Protektor af ordblindeforeningen Danmark</h3>
                         <p>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc sed consectetur metus. Aliquam commodo mi ut arcu hendrerit finibus. Ut non quam risus. Aliquam ut magna egestas, egestas justo et, congue nisl.
@@ -72,8 +73,11 @@ const Home = () => {
                         <p>
                             Foto: Steen Brogaard
                         </p>
-                        <div>
-                            <Link href="/" className="button-two">Læs mere om Protektionerne</Link>
+                        <div className="flex sm:hidden">
+                            <Link href="/" className="button-two">Læs mere</Link>
+                        </div>
+                         <div className="hidden sm:flex">
+                            <Link href="/" className="button-two">Læs mere om protektioerne</Link>
                         </div>
                         </div>
                     
@@ -83,12 +87,12 @@ const Home = () => {
             <div className="w-full bg-bg flex flex-col items-center">
                 <section className="foreningen content-container flex flex-col gap-12 items-center border-primary">
                     <div className="flex lg:flex-row items-center flex-col gap-12">
-                        <div className="w-56/100 h-40 bg-black">
+                        <div className="md:w-56/100 w-8/10 h-40 bg-black">
 
                         </div>
 
-                        <div className="flex flex-col gap-4 w-42/100">
-                            <h2 className="header-one">Ordblindeforeningen</h2>
+                        <div className="flex flex-col gap-4 lg:w-42/100 w-8/10">
+                            <h2 className="header-one">Ordblinde&shy;foreningen</h2>
                             <h3 className="header-two">Mission statement</h3>
                             <p>
                                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc sed consectetur metus. Aliquam commodo mi ut arcu hendrerit finibus. Ut non quam risus. Aliquam ut m
@@ -100,8 +104,8 @@ const Home = () => {
                     </div>
 
                     <div className="flex lg:flex-row flex-col-reverse items-center gap-12">
-                        <div className="flex flex-col gap-4 w-42/100">
-                            <h2 className="header-one">Ordblindeforeningen</h2>
+                        <div className="flex flex-col gap-4 lg:w-42/100 w-8/10">
+                            <h2 className="header-one">Ordblinde&shy;foreningen</h2>
                             <h3 className="header-two">Mission statement</h3>
                             <p>
                                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc sed consectetur metus. Aliquam commodo mi ut arcu hendrerit finibus. Ut non quam risus. Aliquam ut m
@@ -111,7 +115,7 @@ const Home = () => {
                             </p>
                         </div>
 
-                        <div className="w-56/100 h-40 bg-black">
+                        <div className="md:w-56/100 w-8/10 h-40 bg-black">
 
                         </div>
                     </div>
@@ -143,44 +147,11 @@ const Home = () => {
                 <h2 className="header-hero">
                     FAQ
                 </h2>
-                <div className="w-120 border-4 border-primary gap-4 flex flex-col p-4">
-                    <div className="flex flex-row items-center gap-4">
-                        <div className="h-8 w-8 border-2 border-primary bg-white">
+                
 
-                        </div>
-                        <h3 className="header-two">Hvad er ordblindhed?</h3>
-                    </div>
-
-                    <div className="w-full">
-                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maxime corrupti beatae dignissimos tenetur, ullam repellat corporis quae quis itaque voluptatibus illo autem sapiente sed, commodi, laborum enim perferendis. Consectetur earum eius eligendi sit quaerat dolor fugiat. Rem provident laudantium totam eaque nam dolore accusamus dolorum? Laborum sint totam architecto magnam?
-                    </div>
-                </div>
-
-                <div className="w-120 border-4 border-primary gap-4 flex flex-col p-4">
-                    <div className="flex flex-row items-center gap-4">
-                        <div className="h-8 w-8 border-2 border-primary bg-white">
-
-                        </div>
-                        <h3 className="header-two">Hvad er ordblindhed?</h3>
-                    </div>
-
-                    <div className="w-full">
-                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maxime corrupti beatae dignissimos tenetur, ullam repellat corporis quae quis itaque voluptatibus illo autem sapiente sed, commodi, laborum enim perferendis. Consectetur earum eius eligendi sit quaerat dolor fugiat. Rem provident laudantium totam eaque nam dolore accusamus dolorum? Laborum sint totam architecto magnam?
-                    </div>
-                </div>
-
-                <div className="w-120 border-4 border-primary gap-4 flex flex-col p-4">
-                    <div className="flex flex-row items-center gap-4">
-                        <div className="h-8 w-8 border-2 border-primary bg-white">
-
-                        </div>
-                        <h3 className="header-two">Hvad er ordblindhed?</h3>
-                    </div>
-
-                    <div className="w-full">
-                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maxime corrupti beatae dignissimos tenetur, ullam repellat corporis quae quis itaque voluptatibus illo autem sapiente sed, commodi, laborum enim perferendis. Consectetur earum eius eligendi sit quaerat dolor fugiat. Rem provident laudantium totam eaque nam dolore accusamus dolorum? Laborum sint totam architecto magnam?
-                    </div>
-                </div>
+                <Foldout />
+                <Foldout />
+                <Foldout />
 
                 <div>
                     <Link href="/" className="button-two">Se alle spørgsmål</Link>

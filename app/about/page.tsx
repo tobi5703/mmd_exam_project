@@ -1,5 +1,6 @@
 import React from "react";
 import EmployeeCard from "../components/employee_card";
+import Foldout from "../components/foldout";
 
 const About = () => {
     return (
@@ -25,7 +26,7 @@ const About = () => {
                 <h2 className="header-two">Foreningens formål og historie</h2>
                 <div className="flex lg:flex-row items-center lg:justify-between flex-col gap-4">
                     <div className="flex flex-col w-115 gap-4" >
-                        <ul>
+                        <ul className="list-disc">
                             <li>Vi Varetage interesser for mennesker med ordblindhed over for myndigheder og offentligheden.</li>
                             <li>vi Arbejder for en generel anerkendelse af ordblindhed og udbrede kendskabet til vilkår og muligheder for mennesker med ordblindhed.</li>
                         </ul>
@@ -33,11 +34,11 @@ const About = () => {
                         <p>Foreningen er landsdækkende og er delt op i lokalkredse. Medlemmerne tilbydes bl.a. Ordblindemagasinet 1 gang årligt, rådgivning om muligheder vedr. skole, uddannelse og job og tilbud om at deltage i foreningens lokale og landsdækkende arrangementer.</p>
                     </div>
                     <div className="flex flex-col w-115 gap-4">
-                        <div className="w-115 h-20 border-2 border-primary"></div>
-                        <div className="w-115 h-20 border-2 border-primary"></div>
-                        <div className="w-115 h-20 border-2 border-primary"></div>
-                        <div className="w-115 h-20 border-2 border-primary"></div>
-                        <div className="w-115 h-20 border-2 border-primary"></div>
+                        <Foldout />
+                        <Foldout />
+                        <Foldout />
+                        <Foldout />
+                        <Foldout />
                     </div>
                 </div>
             

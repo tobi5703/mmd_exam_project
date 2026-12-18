@@ -1,10 +1,15 @@
 import Link from "next/link";
 import Image from "next/image";
 
+import HeaderSmall from "./header_small";
+
+//CSS for arrow from here: https://stackoverflow.com/questions/23706460/how-to-show-an-arrow-down-symbol-with-css
+
 const Header = () => {
     return(
-         <header className="m-4 sticky top-4 shadow-md border-t-2 border-primaryDark">
-          <nav className=" bg-bg h-24 px-4  flex justify-between">
+        <header className="m-4 sticky top-4 shadow-md border-t-2 border-primaryDark">
+          {/* Render on 1250 px and above */}
+          <nav className=" bg-bg h-24 px-4 hidden  xl:flex justify-between">
             <Link href="/" >
               <div className=" h-full flex flex-row items-center gap-4">
                   <Image 
@@ -23,9 +28,10 @@ const Header = () => {
 
             
             <div className=" h-full flex">
+
               <ul className="flex flex-row items-center nav-bar-ul">
                 <li className="nav-bar-li has-dropdown">
-                  <Link href="/about">Om foreningen</Link>
+                  <Link className="flex flex-row items-center gap-1" href="/about">Om foreningen <div className="nav-bar-arrow-down"></div></Link>
                    <ul className="dropdown bg-bgDark gap-y-10">
                     <li className="p-2 dropdown-item">FAQ - Ofte Stillede spørgsmål</li>
                     <li className="p-2 dropdown-item">Mission Statement</li>
@@ -36,7 +42,9 @@ const Header = () => {
                 </li>
                 
                 <li className="nav-bar-li has-dropdown">
-                  <Link href="/">Vejledning og resourcer</Link>
+              
+                  <Link className="flex flex-row items-center gap-1" href="/">Vejledning og resourcer <div className="nav-bar-arrow-down"></div></Link>
+
                    <ul className="dropdown bg-bgDark gap-y-10">
                     <li className="p-2 dropdown-item">Resourcer til ordblinde</li>
                     <li className="p-2 dropdown-item">Test af ordblindhed</li>
@@ -46,37 +54,39 @@ const Header = () => {
                     <li className="p-2 dropdown-item">Informationsvideoer</li>
                   </ul>
                 </li>
+
                 <li className="nav-bar-li has-dropdown">
-                  <Link href="/events">Nyheder</Link>
+                  <Link className="flex flex-row items-center gap-1" href="/events">Nyheder <div className="nav-bar-arrow-down"></div></Link>
                    <ul className="dropdown bg-bgDark gap-y-10">
                     <li className="p-2 dropdown-item">Nyhedsbrev</li>
                     <li className="p-2 dropdown-item">Begivenheder</li>
                   </ul>
                 </li>
+
                 <li className="nav-bar-li has-dropdown">
-                  <Link href="/membership">Medlem og frivillig</Link>
+                  <Link className="flex flex-row items-center gap-1" href="/membership">Medlem og frivillig <div className="nav-bar-arrow-down"></div></Link>
+
                    <ul className="dropdown bg-bgDark gap-y-10">
                     <li className="p-2 dropdown-item">Bliv Medlem</li>
                     <li className="p-2 dropdown-item">Bliv frivillig</li>
                     <li className="p-2 dropdown-item">Støt os</li>
                   </ul>
                 </li>
-                <li className="nav-bar-li has-dropdown">
-                  <Link href="/">Resourcer</Link>
-                  <ul className="dropdown bg-bgDark gap-y-10">
-                    <li className="p-2 dropdown-item">Resourcer til ordblinde</li>
-                    <li className="p-2 dropdown-item">Test af ordblindhed</li>
-                  </ul>
-                </li>
+
                  <li className="nav-bar-li">
                   <Link href="/">Kontakt</Link>
                 </li>
+
                 <li className="nav-bar-li">
                   <Link href="/">Shop</Link>
                 </li>
+
               </ul>
             </div> 
           </nav>
+          
+          <HeaderSmall />
+
         </header>
     )
 }

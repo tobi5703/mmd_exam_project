@@ -5,7 +5,7 @@ const Footer = () => {
     return (
         <footer className="w-full bg-bg mt-40 flex flex-col items-center ">
             <div className="content-container flex flex-col lg:justify-between lg:flex-row gap-16">
-                <div className="lg:w-1/4 flex lg:flex-col flex-row gap-4 ">
+                <div className="lg:w-1/4 flex flex-col gap-4 ">
                     <div className=" flex flex-row items-center gap-4">
                         <Image 
                         width={80}
@@ -69,36 +69,36 @@ const Footer = () => {
                         </p>
                     </div>
 
-                    <div>
+                    <p>
                         Har du brug for at blive ringet op, så send en kort mail eller lydfil med navn, telefonnummer og evt. emne til kontor@ordblind.org. Du hører fra os hurtigst muligt. Denne service er kun tiltænkt personer med særlige behov.
-                    </div>
+                    </p>
                 </div>
                 
-                <div className="lg:w-1/4 flex lg:flex-col flex-row gap-8">
+                <div className="lg:w-1/4 flex flex-col gap-8">
                     <div>
                         <p>Information til de frivillige</p>
-                        <ul className="flex flex-col">
-                            <li>- Til di frivillige</li>
-                            <li>- Årsberetninger</li>
-                            <li>- Årsregnskaber</li>
+                        <ul className="flex flex-col list-disc">
+                            <li>Til di frivillige</li>
+                            <li>Årsberetninger</li>
+                            <li>Årsregnskaber</li>
                         </ul>
                     </div>
 
                     <div>
                         <p>Information til de frivillige</p>
-                        <ul className="flex flex-col">
-                            <li>- Til di frivillige</li>
-                            <li>- Årsberetninger</li>
-                            <li>- Årsregnskaber</li>
+                        <ul className="flex flex-col list-disc">
+                            <li>Til di frivillige</li>
+                            <li>Årsberetninger</li>
+                            <li>Årsregnskaber</li>
                         </ul>
                     </div>
 
                     <div>
                         <p>Information til de frivillige</p>
-                        <ul className="flex flex-col">
-                            <li>- Til di frivillige</li>
-                            <li>- Årsberetninger</li>
-                            <li>- Årsregnskaber</li>
+                        <ul className="flex flex-col list-disc">
+                            <li>Til di frivillige</li>
+                            <li>Årsberetninger</li>
+                            <li>Årsregnskaber</li>
                         </ul>
                     </div>
                 </div>
