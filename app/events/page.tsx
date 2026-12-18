@@ -8,9 +8,9 @@ const Events = () => {
                 Events
             </h1>
             <div className="w-full grid xl:grid-cols-2 grid-cols-1 justify-between justify-items-center">
-                <EventCard />
-                <EventCard />
-                <EventCard />
+                <EventCard module="1"/>
+                <EventCard module="2"/>
+                <EventCard module="3"/>
             </div>
         </div>
     )

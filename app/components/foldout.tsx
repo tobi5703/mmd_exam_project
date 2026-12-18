@@ -31,7 +31,7 @@ const PlusMinusSign = {
 }
 
     return (
-    <div onClick={displayMore} style={FoldoutStyle} className="w-full  border-4 border-primary bg-bgDark max-w-120 border-4 gap-4 flex flex-col p-4">
+    <div onClick={displayMore} style={FoldoutStyle} className="w-full cursor-pointer border-4 border-primary bg-bgDark max-w-120 border-4 gap-4 flex flex-col p-4">
           <div className="flex flex-row items-center gap-4">
             <div className="h-8 w-8 border-2 border-primary bg-white flex flex-col justift-center items-center p-0">
                 <p style={PlusMinusSign} className="">{sign}</p>

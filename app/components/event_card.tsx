@@ -1,13 +1,13 @@
 import Link from "next/link";
 import Image from "next/image";
 
-const EventCard = () => {
+const EventCard = ({module = "1"}:{module:string}) => {
     return(
-        <div className="event-card scrollable-stop h-115 min-w-123 max-w-123 bg-secondary mb-2 flex flex-col p-4">
+        <div className="event-card scrollable-stop h-115 lg:min-w-123 lg:max-w-123 min-w-90 bg-secondary mb-2 flex flex-col p-4">
             <div className="w-full h-62 border-2 border-black">
             </div>
             <h3 className="header-three text-zinc-50">
-                Lær at bruge AI i dit arbejdsliv - Modul 1: Hvad er AI? (Online)
+                Lær at bruge AI i dit arbejdsliv - Modul {module}: Hvad er AI? (Online)
             </h3>
             <div >
                 <p className="event-card">20 januar 2027</p>

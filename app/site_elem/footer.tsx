@@ -85,20 +85,18 @@ const Footer = () => {
                     </div>
 
                     <div>
-                        <p>Information til de frivillige</p>
+                        <p>Bliv medlem og støt os:</p>
                         <ul className="flex flex-col list-disc">
-                            <li>Til di frivillige</li>
-                            <li>Årsberetninger</li>
-                            <li>Årsregnskaber</li>
+                            <li>Bliv medlem</li>
+                            <li>Støt os</li>
                         </ul>
                     </div>
 
                     <div>
-                        <p>Information til de frivillige</p>
+                        <p>Genvej til/shortcut to:</p>
                         <ul className="flex flex-col list-disc">
-                            <li>Til di frivillige</li>
-                            <li>Årsberetninger</li>
-                            <li>Årsregnskaber</li>
+                            <li>Ofte stillede spørgsmål</li>
+                            <li>Information in english</li>
                         </ul>
                     </div>
                 </div>

@@ -226,7 +226,8 @@ ul {
 
 .scrollable {
   scroll-snap-type: x mandatory;
-  flex: none
+  overflow-x: scroll;
+  scroll-behavior: smooth;
 }
 
 .scrollable-stop {

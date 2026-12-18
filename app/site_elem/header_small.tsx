@@ -23,7 +23,7 @@ const HeaderSmall = () => {
     return (
 
         <div className="xl:hidden w-full flex flex-col">
-            <nav className="bg-bg h-24 flex  w-full justify-between items-center">
+            <nav className="bg-bg h-24 flex  w-full justify-between items-center border-b-2 border-bgDark">
                 <Link href="/" >
                     <div className=" h-full flex flex-row items-center gap-4">
                         <Image 
